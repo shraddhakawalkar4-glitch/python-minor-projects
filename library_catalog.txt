@@ -1,0 +1,27 @@
+LIBRARY CATALOG
+==================================================
+ISBN : 101
+Title : Python Programming
+Author : John Smith
+Status : Available
+--------------------------------------------------
+ISBN : 102
+Title : Atomic Habits
+Author : James clear
+Status : Available
+--------------------------------------------------
+ISBN : 103
+Title : Think and Grow Rich
+Author : Napoleon Hill
+Status : Available
+--------------------------------------------------
+ISBN : 104
+Title : Ikigai
+Author : Hector Garcia
+Status : Available
+--------------------------------------------------
+ISBN : 105
+Title : Zero to one
+Author : Peter Thiel
+Status : Available
+--------------------------------------------------

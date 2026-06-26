@@ -1,0 +1,10 @@
+Burger | Food | 300.0 | 2-6-2026
+Noodles | Food | 400.0 | 3-1-2026
+Perfume | Perfume | 100.0 | 2-3-2026
+Shoes | Footwear | 700.0 | 3-6-2026
+Grapes | Fruits | 200.0 | 3-3-2026
+Cabbage | Vegetable | 100.0 | 2-6-2026
+Rice | Grocery | 60.0 | 2-6-2026
+Potato | vegetable | 40.0 | 3-6-2026
+Facewash | cosmetic | 200.0 | 4-2-2026
+orange | fruits | 120.0 | 4-3-2026
